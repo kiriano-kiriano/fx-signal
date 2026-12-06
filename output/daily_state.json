@@ -10,7 +10,7 @@
     "account_balance": 100000.0,
     "risk_per_trade": 0.02,
     "max_leverage": 20.0,
-    "generated_at": "2026-12-05T03:44:22.019453"
+    "generated_at": "2026-12-06T03:23:36.662884"
   },
   "pairs": {
     "USDJPY": {
@@ -1167,34 +1167,23 @@
     },
     "EURJPY": {
       "pair": "EURJPY",
-      "current_equity": 4244575.925695622,
+      "current_equity": 4158298.8630782203,
       "today_signal": null,
-      "open_position": {
+      "open_position": null,
+      "yesterday_result": {
         "entry_date": "2026-11-25T00:00:00",
+        "exit_date": "2026-12-05T00:00:00",
         "direction": 1,
         "entry_price": 174.60400390625,
-        "current_price": 174.01699829101562,
+        "exit_price": 173.37861500235155,
         "stop_price": 173.37861500235155,
         "target_price": 176.14705123901368,
         "leverage": 2.8497728900721295,
-        "unrealized_pnl_pct": -0.00958072352976067,
-        "hold_days": 9
+        "pnl_pct": -0.020326426980632386,
+        "reason": "stop",
+        "hold_days": 10
       },
-      "yesterday_result": null,
       "recent_trades": [
-        {
-          "entry_date": "2025-05-05T00:00:00",
-          "exit_date": "2025-05-06T00:00:00",
-          "direction": -1,
-          "entry_price": 163.7469940185547,
-          "exit_price": 161.9161819458008,
-          "stop_price": 164.31717643659292,
-          "target_price": 161.9161819458008,
-          "leverage": 5.743670405760423,
-          "pnl_pct": 0.06351693828035544,
-          "reason": "target",
-          "hold_days": 1
-        },
         {
           "entry_date": "2025-06-09T00:00:00",
           "exit_date": "2025-06-10T00:00:00",
@@ -1571,6 +1560,19 @@
           "pnl_pct": 0.019370346853467196,
           "reason": "stop",
           "hold_days": 1
+        },
+        {
+          "entry_date": "2026-11-25T00:00:00",
+          "exit_date": "2026-12-05T00:00:00",
+          "direction": 1,
+          "entry_price": 174.60400390625,
+          "exit_price": 173.37861500235155,
+          "stop_price": 173.37861500235155,
+          "target_price": 176.14705123901368,
+          "leverage": 2.8497728900721295,
+          "pnl_pct": -0.020326426980632386,
+          "reason": "stop",
+          "hold_days": 10
         }
       ],
       "equity_curve": [
@@ -2296,24 +2298,24 @@
         },
         {
           "date": "2026-12-31",
-          "equity": 4244575.925695622
+          "equity": 4158298.8630782203
         }
       ],
       "metrics": {
-        "trades": 167,
-        "total_return_pct": 4144.575925695623,
-        "cagr_pct": 28.391757871321154,
-        "sharpe": 1.1779792840839878,
+        "trades": 168,
+        "total_return_pct": 4058.29886307822,
+        "cagr_pct": 28.21026229997763,
+        "sharpe": 1.1716222909828269,
         "max_dd_pct": -5.867035516402722,
-        "win_rate_pct": 69.46107784431138,
-        "payoff": 2.514396427048916,
-        "expectancy_pct": 2.445857284201661,
+        "win_rate_pct": 69.04761904761905,
+        "payoff": 2.5048747672627854,
+        "expectancy_pct": 2.419199546211989,
         "avg_win_pct": 4.2673611836380125,
-        "avg_loss_pct": -1.6971711929476878,
-        "profit_factor": 5.719019324268126
+        "avg_loss_pct": -1.7036225680460637,
+        "profit_factor": 5.587797557740063
       },
-      "last_close": 174.01699829101562,
-      "last_date": "2026-12-04T00:00:00"
+      "last_close": 173.25,
+      "last_date": "2026-12-05T00:00:00"
     },
     "GBPJPY": {
       "pair": "GBPJPY",
