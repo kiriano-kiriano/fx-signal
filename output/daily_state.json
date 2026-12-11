@@ -10,14 +10,24 @@
     "account_balance": 100000.0,
     "risk_per_trade": 0.02,
     "max_leverage": 20.0,
-    "generated_at": "2026-12-10T10:38:42.005118"
+    "generated_at": "2026-12-11T11:41:18.239531"
   },
   "pairs": {
     "USDJPY": {
       "pair": "USDJPY",
       "current_equity": 2849923.080635166,
       "today_signal": null,
-      "open_position": null,
+      "open_position": {
+        "entry_date": "2026-12-11T00:00:00",
+        "direction": -1,
+        "entry_price": 161.5290069580078,
+        "current_price": 161.23699951171875,
+        "stop_price": 161.56603084156438,
+        "target_price": 159.8881492614746,
+        "leverage": 20.0,
+        "unrealized_pnl_pct": 0.03615541899108867,
+        "hold_days": 0
+      },
       "yesterday_result": null,
       "recent_trades": [
         {
@@ -1140,8 +1150,8 @@
       "metrics": {
         "trades": 159,
         "total_return_pct": 2749.9230806351657,
-        "cagr_pct": 25.031622115194164,
-        "sharpe": 1.193497792665686,
+        "cagr_pct": 25.02652334615938,
+        "sharpe": 1.1933441415009347,
         "max_dd_pct": -12.330891862574488,
         "win_rate_pct": 66.66666666666666,
         "payoff": 2.405149091195411,
@@ -1150,8 +1160,8 @@
         "avg_loss_pct": -1.7912086599491526,
         "profit_factor": 4.8102981823908255
       },
-      "last_close": 161.0970001220703,
-      "last_date": "2026-12-10T00:00:00"
+      "last_close": 161.23699951171875,
+      "last_date": "2026-12-11T00:00:00"
     },
     "EURJPY": {
       "pair": "EURJPY",
@@ -1161,12 +1171,12 @@
         "entry_date": "2026-11-25T00:00:00",
         "direction": 1,
         "entry_price": 174.60400390625,
-        "current_price": 175.13999938964844,
+        "current_price": 174.57200622558594,
         "stop_price": 173.37861500235152,
         "target_price": 176.14705123901368,
         "leverage": 2.8497728900720634,
-        "unrealized_pnl_pct": 0.008748169363917214,
-        "hold_days": 15
+        "unrealized_pnl_pct": -0.0005222453143204486,
+        "hold_days": 16
       },
       "yesterday_result": null,
       "recent_trades": [
@@ -2290,8 +2300,8 @@
       "metrics": {
         "trades": 167,
         "total_return_pct": 4144.575925692933,
-        "cagr_pct": 28.39761653266397,
-        "sharpe": 1.1781308574716014,
+        "cagr_pct": 28.391757871315736,
+        "sharpe": 1.1779792840838348,
         "max_dd_pct": -5.867035516404133,
         "win_rate_pct": 69.46107784431138,
         "payoff": 2.5143964270480663,
@@ -2300,8 +2310,8 @@
         "avg_loss_pct": -1.6971711929481108,
         "profit_factor": 5.719019324266193
       },
-      "last_close": 175.13999938964844,
-      "last_date": "2026-12-10T00:00:00"
+      "last_close": 174.57200622558594,
+      "last_date": "2026-12-11T00:00:00"
     },
     "GBPJPY": {
       "pair": "GBPJPY",
@@ -3430,8 +3440,8 @@
       "metrics": {
         "trades": 167,
         "total_return_pct": 8025.060384462684,
-        "cagr_pct": 34.079522537405914,
-        "sharpe": 0.9674056128090762,
+        "cagr_pct": 34.07234482733963,
+        "sharpe": 0.9672813407961116,
         "max_dd_pct": -8.477578228068202,
         "win_rate_pct": 64.67065868263472,
         "payoff": 3.4815412115089774,
@@ -3440,8 +3450,8 @@
         "avg_loss_pct": -1.6022718186407534,
         "profit_factor": 6.37299069225372
       },
-      "last_close": 210.01300048828125,
-      "last_date": "2026-12-10T00:00:00"
+      "last_close": 208.927001953125,
+      "last_date": "2026-12-11T00:00:00"
     }
   }
 }
