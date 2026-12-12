@@ -10,7 +10,7 @@
     "account_balance": 100000.0,
     "risk_per_trade": 0.02,
     "max_leverage": 20.0,
-    "generated_at": "2026-12-11T11:41:18.239531"
+    "generated_at": "2026-12-12T11:55:41.886118"
   },
   "pairs": {
     "USDJPY": {
@@ -20,12 +20,12 @@
       "open_position": {
         "entry_date": "2026-12-11T00:00:00",
         "direction": -1,
-        "entry_price": 161.5290069580078,
-        "current_price": 161.23699951171875,
+        "entry_price": 161.51499938964844,
+        "current_price": 161.55999755859375,
         "stop_price": 161.56603084156438,
         "target_price": 159.8881492614746,
         "leverage": 20.0,
-        "unrealized_pnl_pct": 0.03615541899108867,
+        "unrealized_pnl_pct": -0.005572011158760088,
         "hold_days": 0
       },
       "yesterday_result": null,
@@ -1160,7 +1160,7 @@
         "avg_loss_pct": -1.7912086599491526,
         "profit_factor": 4.8102981823908255
       },
-      "last_close": 161.23699951171875,
+      "last_close": 161.55999755859375,
       "last_date": "2026-12-11T00:00:00"
     },
     "EURJPY": {
@@ -1171,11 +1171,11 @@
         "entry_date": "2026-11-25T00:00:00",
         "direction": 1,
         "entry_price": 174.60400390625,
-        "current_price": 174.57200622558594,
+        "current_price": 173.86500549316406,
         "stop_price": 173.37861500235152,
         "target_price": 176.14705123901368,
         "leverage": 2.8497728900720634,
-        "unrealized_pnl_pct": -0.0005222453143204486,
+        "unrealized_pnl_pct": -0.0120614510337881,
         "hold_days": 16
       },
       "yesterday_result": null,
@@ -2310,7 +2310,7 @@
         "avg_loss_pct": -1.6971711929481108,
         "profit_factor": 5.719019324266193
       },
-      "last_close": 174.57200622558594,
+      "last_close": 173.86500549316406,
       "last_date": "2026-12-11T00:00:00"
     },
     "GBPJPY": {
@@ -3450,7 +3450,7 @@
         "avg_loss_pct": -1.6022718186407534,
         "profit_factor": 6.37299069225372
       },
-      "last_close": 208.927001953125,
+      "last_close": 208.5330047607422,
       "last_date": "2026-12-11T00:00:00"
     }
   }
