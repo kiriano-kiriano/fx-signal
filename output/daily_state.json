@@ -10,7 +10,7 @@
     "account_balance": 100000.0,
     "risk_per_trade": 0.02,
     "max_leverage": 20.0,
-    "generated_at": "2026-12-19T01:30:14.210647"
+    "generated_at": "2026-12-20T01:18:18.910433"
   },
   "pairs": {
     "USDJPY": {
@@ -1156,19 +1156,18 @@
     "EURJPY": {
       "pair": "EURJPY",
       "current_equity": 4158298.8630747213,
-      "today_signal": {
-        "pair": "EURJPY",
+      "today_signal": null,
+      "open_position": {
+        "entry_date": "2026-12-19T00:00:00",
         "direction": 1,
-        "direction_label": "買い",
-        "entry_price_est": 173.28599548339844,
+        "entry_price": 172.30499267578125,
+        "current_price": 172.30499267578125,
         "stop_price": 172.78408348279342,
         "target_price": 174.15179901123048,
-        "estimated_leverage": 6.905034957303877,
-        "stop_distance_pct": 0.28964371829638286,
-        "target_distance_pct": 0.4996384880479221,
-        "signal_date": "2026-12-18T00:00:00"
+        "leverage": 7.192999329306865,
+        "unrealized_pnl_pct": 0.0,
+        "hold_days": 0
       },
-      "open_position": null,
       "yesterday_result": null,
       "recent_trades": [
         {
@@ -2291,8 +2290,8 @@
       "metrics": {
         "trades": 168,
         "total_return_pct": 4058.298863074722,
-        "cagr_pct": 28.216078501669315,
-        "sharpe": 1.1717729989367116,
+        "cagr_pct": 28.210262299970434,
+        "sharpe": 1.1716222909826197,
         "max_dd_pct": -5.8670355164047265,
         "win_rate_pct": 69.04761904761905,
         "payoff": 2.504874767261654,
@@ -2301,8 +2300,8 @@
         "avg_loss_pct": -1.7036225680466377,
         "profit_factor": 5.587797557737538
       },
-      "last_close": 173.28599548339844,
-      "last_date": "2026-12-18T00:00:00"
+      "last_close": 172.30499267578125,
+      "last_date": "2026-12-19T00:00:00"
     },
     "GBPJPY": {
       "pair": "GBPJPY",
