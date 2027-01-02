@@ -10,7 +10,7 @@
     "account_balance": 100000.0,
     "risk_per_trade": 0.02,
     "max_leverage": 20.0,
-    "generated_at": "2027-01-01T03:01:09.610027"
+    "generated_at": "2027-01-02T02:49:22.160291"
   },
   "pairs": {
     "USDJPY": {
@@ -1152,18 +1152,19 @@
     "EURJPY": {
       "pair": "EURJPY",
       "current_equity": 4338014.437125434,
-      "today_signal": null,
-      "open_position": {
-        "entry_date": "2027-01-01T00:00:00",
+      "today_signal": {
+        "pair": "EURJPY",
         "direction": 1,
-        "entry_price": 171.5449981689453,
-        "current_price": 171.5449981689453,
+        "direction_label": "買い",
+        "entry_price_est": 172.1230010986328,
         "stop_price": 171.67796831029952,
         "target_price": 173.59150009155275,
-        "leverage": 20.0,
-        "unrealized_pnl_pct": 0.0,
-        "hold_days": 0
+        "estimated_leverage": 7.7352952686140855,
+        "stop_distance_pct": 0.25855509460834525,
+        "target_distance_pct": 0.8531683642202063,
+        "signal_date": "2026-12-31T00:00:00"
       },
+      "open_position": null,
       "yesterday_result": null,
       "recent_trades": [
         {
@@ -2277,17 +2278,13 @@
         {
           "date": "2026-12-31",
           "equity": 4338014.437125434
-        },
-        {
-          "date": "2027-01-31",
-          "equity": 4338014.437125434
         }
       ],
       "metrics": {
         "trades": 170,
         "total_return_pct": 4238.014437125434,
-        "cagr_pct": 28.578299312337418,
-        "sharpe": 1.183443414909456,
+        "cagr_pct": 28.584200571127493,
+        "sharpe": 1.183595738124539,
         "max_dd_pct": -5.8670355164047265,
         "win_rate_pct": 69.41176470588235,
         "payoff": 2.4837601659477633,
@@ -2296,8 +2293,8 @@
         "avg_loss_pct": -1.7036225680466377,
         "profit_factor": 5.636224991958389
       },
-      "last_close": 171.5449981689453,
-      "last_date": "2027-01-01T00:00:00"
+      "last_close": 172.1230010986328,
+      "last_date": "2026-12-31T00:00:00"
     },
     "GBPJPY": {
       "pair": "GBPJPY",
@@ -3417,17 +3414,13 @@
         {
           "date": "2026-12-31",
           "equity": 8414076.622837333
-        },
-        {
-          "date": "2027-01-31",
-          "equity": 8414076.622837333
         }
       ],
       "metrics": {
         "trades": 168,
         "total_return_pct": 8314.076622837332,
-        "cagr_pct": 34.38516674334955,
-        "sharpe": 0.9738595273155011,
+        "cagr_pct": 34.39241838589282,
+        "sharpe": 0.9739846828254054,
         "max_dd_pct": -8.477578228066909,
         "win_rate_pct": 64.88095238095238,
         "payoff": 3.4699677427406486,
@@ -3436,8 +3429,8 @@
         "avg_loss_pct": -1.6022718186404377,
         "profit_factor": 6.410618372181878
       },
-      "last_close": 206.2969970703125,
-      "last_date": "2027-01-01T00:00:00"
+      "last_close": 206.29100036621094,
+      "last_date": "2026-12-31T00:00:00"
     }
   }
 }
